@@ -95,7 +95,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "mcp", specifier = "==2.3.0" },
-    { name = "openai-codex", specifier = "==0.177.1" },
+    { name = "openai-codex", specifier = "==0.179.0" },
 ]
 
 [package.metadata.requires-dev]
@@ -296,31 +296,31 @@ wheels = [
 
 [[package]]
 name = "openai-codex"
-version = "0.177.1"
+version = "0.179.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "openai-codex-cli-bin" },
     { name = "packaging" },
     { name = "pydantic" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/14/81/27b99aa99e4ba1c10e7f215195ad7fddbcaa34928a28d2ba686f51ad3f72/openai_codex-0.177.1.tar.gz", hash = "sha256:04cb968ea14c27fdb166ee5d0f867430528778bbdecfd3bdfd8db31969ae1b78", size = 101098, upload-time = "2026-12-11T06:04:04.129Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/32/d7/57d477f6c3b98c77c936087e51cb2637faf3bc7509a472283bfa6b2d1709/openai_codex-0.179.0.tar.gz", hash = "sha256:e9996e2a99bd3f406d6e29af793a195a9c7f81818cc4668516261dd920b50170", size = 104599, upload-time = "2026-12-17T23:07:11.526Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/19/ae/cc335e831c94f603a492d9ffa77897310cce97c55a521304c1fe6e05af06/openai_codex-0.177.1-py3-none-any.whl", hash = "sha256:08954d647a40e6986831a06398748e8d75d0b7a688e5c85c20ba82dd1e4af8b6", size = 107626, upload-time = "2026-12-11T06:04:02.582Z" },
+    { url = "https://files.pythonhosted.org/packages/4c/28/5698bd33bb7e8efcff51bb4c73fca16d85968af36eea768c4391e9d08e47/openai_codex-0.179.0-py3-none-any.whl", hash = "sha256:484171bdb5110e9ddf2d4df6ed1c7ea56722e03abacf56cadf8b802d3c73af43", size = 111124, upload-time = "2026-12-17T23:07:10.096Z" },
 ]
 
 [[package]]
 name = "openai-codex-cli-bin"
-version = "0.177.1"
+version = "0.179.0"
 source = { registry = "https://pypi.org/simple" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/41/82/1dd42ce4f59281115c6f3b8dcb9dc0b1820a9c6ddc6ac261a3877eba7018/openai_codex_cli_bin-0.177.1-py3-none-macosx_10_9_x86_64.whl", hash = "sha256:4796a0996deb9f5108ebf10b001ddba1967e3ed2e96844baa8a9ecf7f5961221", size = 175990328, upload-time = "2026-12-11T06:02:48.778Z" },
-    { url = "https://files.pythonhosted.org/packages/38/bf/c5d69a636e2404a819af705d857c0f62cb639406f349d567a95f97a0516e/openai_codex_cli_bin-0.177.1-py3-none-macosx_11_0_arm64.whl", hash = "sha256:3c9457920a829188f78384fb76b8875822d08973ea0fcd5533b2679909677a7f", size = 162319065, upload-time = "2026-12-11T06:02:54.745Z" },
-    { url = "https://files.pythonhosted.org/packages/d1/52/13f5733efa0f71e75df6c2fddf8293de3687d409160c1a3f631d8e34749a/openai_codex_cli_bin-0.177.1-py3-none-manylinux_2_17_aarch64.whl", hash = "sha256:bcb47d6b7cecfc80f32d0aecc8ffc76aa52f22c4311db48b627e69a268f8a9f0", size = 176684170, upload-time = "2026-12-11T06:03:00.676Z" },
-    { url = "https://files.pythonhosted.org/packages/26/5f/06fb15f655e91a3f46c70125bf610287d429f0be36f919f856ee590e2826/openai_codex_cli_bin-0.177.1-py3-none-manylinux_2_17_x86_64.whl", hash = "sha256:e5d248f0ad24642d81e5cafaa6182eecd585eeed2f8c031ab63cf94ced1b9b6c", size = 174565746, upload-time = "2026-12-11T06:03:07.919Z" },
-    { url = "https://files.pythonhosted.org/packages/2d/b9/2abed1f1411f0b078d4c4e6e8cbe963483e1ae8357a1c96d94cdd3355e15/openai_codex_cli_bin-0.177.1-py3-none-musllinux_1_1_aarch64.whl", hash = "sha256:ca203b91bc2780ddb0c19875e5d9c8311ad8c7adb6a698d04c970cfed97ada15", size = 193816782, upload-time = "2026-12-11T06:03:14.245Z" },
-    { url = "https://files.pythonhosted.org/packages/78/b3/a326fb14c80800d88199fa43d4bc579a57fa821f2f86f3e22fb0da67c7d1/openai_codex_cli_bin-0.177.1-py3-none-musllinux_1_1_x86_64.whl", hash = "sha256:8f0fa67d93aefa4bbc79b62cc1a252b4d28db3925781e307963d762b664508cd", size = 191790680, upload-time = "2026-12-11T06:03:19.967Z" },
-    { url = "https://files.pythonhosted.org/packages/b9/90/08218d3fedf39965009bc10fc94ac262ae58ec6d7ed5b2b8aa960882569e/openai_codex_cli_bin-0.177.1-py3-none-win_amd64.whl", hash = "sha256:ad95885b6e6eeefa6b72d689d740489d5f2b3c10afc5c25eec82c19f5558fafb", size = 193405898, upload-time = "2026-12-11T06:03:25.994Z" },
-    { url = "https://files.pythonhosted.org/packages/d3/f1/6c7e05242ed2effcf9edb03a30f82fccd6f91ef2628dc88224303af8887d/openai_codex_cli_bin-0.177.1-py3-none-win_arm64.whl", hash = "sha256:2799a494e867019f429510624bcafa0e79e4b75d5309fdf8f4a0ecbd23d64d51", size = 178736034, upload-time = "2026-12-11T06:03:32.585Z" },
+    { url = "https://files.pythonhosted.org/packages/e1/27/def6e30ac9247fb53cac989f0e92a56a86a56b29fe6163fb764416a3e2d4/openai_codex_cli_bin-0.179.0-py3-none-macosx_10_9_x86_64.whl", hash = "sha256:46e524d6aa8aa33c366754a296f07dc911cecc9f0ccd09edffa33e6c69176d56", size = 181588612, upload-time = "2026-12-17T23:05:15.414Z" },
+    { url = "https://files.pythonhosted.org/packages/5c/04/4154eb3e21ca78ccdd2d0d2bb344c24947df1178d3c0ca6beec8f5da04b8/openai_codex_cli_bin-0.179.0-py3-none-macosx_11_0_arm64.whl", hash = "sha256:140bdf312b8f597159ccb7a4ebadb7029d8d69392d8d400585b4efbce2a5dc2a", size = 167580030, upload-time = "2026-12-17T23:05:23.592Z" },
+    { url = "https://files.pythonhosted.org/packages/10/88/2e28d51079610773d13c98455fca089ca1fee0d1c6dca683abc8188f5ed4/openai_codex_cli_bin-0.179.0-py3-none-manylinux_2_17_aarch64.whl", hash = "sha256:d3a3b900c05c1cdfe9c0f2f09d17b1efc74d49c5c661c8776866170da7c5d84d", size = 182649463, upload-time = "2026-12-17T23:05:32.665Z" },
+    { url = "https://files.pythonhosted.org/packages/16/a6/6251a2f0e00f5c2cd94f5999ac6bcbd6bb1b76c91bd63913832ab92501ee/openai_codex_cli_bin-0.179.0-py3-none-manylinux_2_17_x86_64.whl", hash = "sha256:b368bd8bed3c6d687ecdf40169d458d4a04e9ba6be01e9bdd3618c569e7ed053", size = 180683562, upload-time = "2026-12-17T23:05:41.887Z" },
+    { url = "https://files.pythonhosted.org/packages/6c/5f/181602b4289ddde41ba3ce9d777e0b720334d3016df0eee7b3100e194fb3/openai_codex_cli_bin-0.179.0-py3-none-musllinux_1_1_aarch64.whl", hash = "sha256:2cde568d510dd24e68b8a1cfbfca365ba0d45861676d4db71dc1174d7d079c2c", size = 199808451, upload-time = "2026-12-17T23:05:51.161Z" },
+    { url = "https://files.pythonhosted.org/packages/0d/d6/4df1c459575e9e638144d142fec913aa2b1cd7ce73cc21de4a212abc7127/openai_codex_cli_bin-0.179.0-py3-none-musllinux_1_1_x86_64.whl", hash = "sha256:77736fb218d495aea1edc22d396a30a54dc4dbc0fe190a46d338b40dbdfecb09", size = 197941762, upload-time = "2026-12-17T23:05:59.335Z" },
+    { url = "https://files.pythonhosted.org/packages/c2/f2/7115d64d9cd4493cb615c19cc0a60725b13619e6f6d03ea71bcf2fe68a24/openai_codex_cli_bin-0.179.0-py3-none-win_amd64.whl", hash = "sha256:0e7144fdfbdfc5581248655bb1010e22da40f93e5b11e545c0bbc33d187fe96f", size = 199101174, upload-time = "2026-12-17T23:06:07.882Z" },
+    { url = "https://files.pythonhosted.org/packages/15/82/3cfcc8029ae85066bd0224f0d4b3759e9dbeabff3b18cd7e7d8015901197/openai_codex_cli_bin-0.179.0-py3-none-win_arm64.whl", hash = "sha256:2f45efa1eca55479b274fc55ee78e9c2f1c450b4fb654ecf54c54ea78680fe69", size = 183800354, upload-time = "2026-12-17T23:06:16.529Z" },
 ]
 
 [[package]]
